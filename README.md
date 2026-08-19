@@ -13,8 +13,8 @@ A simple and responsive Currency Converter application that allows users to conv
 
 ## 🛠️ Technologies Used
 
-* HTML5
-* CSS3
+* React.js
+* TailwindCss
 * JavaScript
 * Exchange Rate API
 
