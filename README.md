@@ -63,9 +63,7 @@ cd currency_converter
 4. Click the **Convert** button.
 5. View the converted amount instantly.
 
-## 📸 Screenshot
 
-Add screenshots of your application here:
 
 ```text
 screenshots/homepage.png
